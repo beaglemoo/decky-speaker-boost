@@ -1,0 +1,44 @@
+name: Build and release
+
+# Build the plugin and attach an installable zip to a GitHub Release
+# whenever a version tag (vX.Y.Z) is pushed.
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build frontend
+        run: npm run build
+
+      - name: Assemble plugin folder
+        run: |
+          mkdir -p "dist-pkg/Speaker Boost/dist"
+          cp plugin.json package.json main.py README.md LICENSE "dist-pkg/Speaker Boost/"
+          cp dist/index.js "dist-pkg/Speaker Boost/dist/"
+
+      - name: Zip
+        run: |
+          cd dist-pkg
+          zip -r "../Speaker-Boost.zip" "Speaker Boost"
+
+      - name: Attach to release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: Speaker-Boost.zip

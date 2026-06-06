@@ -49,9 +49,18 @@ The plugin is self-contained:
 - **On uninstall** it removes that config, restarts the audio stack, and restores your
   normal speakers as the default - leaving the system exactly as it was.
 
-To install manually, copy the plugin folder to `~/homebrew/plugins/Speaker Boost/` (needs
-`plugin.json`, `package.json`, `main.py`, `dist/index.js`) and restart Decky:
-`sudo systemctl restart plugin_loader`.
+### Install the prebuilt release (no build needed)
+
+1. Download `Speaker-Boost.zip` from the
+   [latest release](https://github.com/beaglemoo/decky-speaker-boost/releases/latest).
+2. Either install it through Decky (Settings -> Developer -> enable, then
+   "Install Plugin from ZIP"), or extract the `Speaker Boost` folder into
+   `~/homebrew/plugins/` and restart Decky:
+   ```
+   sudo systemctl restart plugin_loader
+   ```
+
+(Each tagged release is built automatically by CI and the zip is attached to it.)
 
 ## Caveats
 
