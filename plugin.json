@@ -1,0 +1,11 @@
+{
+  "name": "Speaker Boost",
+  "author": "beaglemoo",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["audio", "volume", "sound"],
+    "description": "Boost speaker volume above 100% (software gain). Re-applies so Steam can't reset it. Built for the Legion Go.",
+    "image": "https://opengraph.githubassets.com/1/SteamDeckHomebrew/PluginLoader"
+  }
+}
