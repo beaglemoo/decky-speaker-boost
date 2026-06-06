@@ -1,8 +1,8 @@
 # Speaker Boost (Decky plugin)
 
 A [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) plugin that makes the
-speakers **louder than 100%** on the Steam Deck and SteamOS handhelds such as the
-**Lenovo Legion Go**, whose built-in speakers are quiet even at full volume.
+speakers **louder than 100%** on the **Lenovo Legion Go 2**, whose built-in speakers are
+quiet even at full volume.
 
 It gives you a Game Mode slider from **100% to 200% in 25% steps** (100 / 125 / 150 / 175 /
 200) that sets a real audio gain. Your volume rocker keeps working completely normally on
@@ -86,7 +86,13 @@ Windows.
 
 ## Tested on
 
-- Lenovo Legion Go, SteamOS 3.9 (Holo), Decky Loader, PipeWire 1.6.
+- **Lenovo Legion Go 2**, **SteamOS 3.9 (Holo)**, Decky Loader, PipeWire 1.6.
+
+This is the **only** hardware and SteamOS version it has been tested on. It has not been
+tested on the original Legion Go, the Steam Deck, or any other handheld or SteamOS build.
+It should work on similar PipeWire-based SteamOS systems since it relies on standard
+PipeWire/`wpctl`/`pw-cli`, but there are no guarantees - use on other hardware at your own
+risk.
 
 ## Credits
 

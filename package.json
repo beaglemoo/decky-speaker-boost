@@ -1,7 +1,7 @@
 {
   "name": "speaker-boost",
   "version": "1.0.0",
-  "description": "Boost speaker volume above 100% on the Legion Go",
+  "description": "Boost speaker volume above 100% on the Lenovo Legion Go 2 (SteamOS) via a PipeWire gain filter",
   "type": "module",
   "scripts": {
     "build": "rollup -c",
